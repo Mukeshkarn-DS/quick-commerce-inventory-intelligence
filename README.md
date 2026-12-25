@@ -159,17 +159,28 @@ Other limitations:
 quick-commerce-inventory-intelligence/
 ├── README.md
 ├── Dataset/
-│   └── README.md
+│   ├── README.md
+│   ├── inventory_audit_clean.csv
+│   └── Quick_Commerce_Inventory_Audit_1000_Records.xlsx
 ├── SQL/
 │   ├── README.md
 │   └── queries_and_views.sql
 ├── PowerBI/
-│   └── README.md
+│   ├── README.md
+│   ├── UPLOAD_FINAL_PBIX_HERE.md
+│   └── Quick_Commerce_Inventory_Intelligence.pbix  # add your final PBIX
 ├── Documentation/
-│   └── README.md
+│   ├── README.md
+│   └── Quick_Commerce_Inventory_Analysis_Report.docx
 └── Screenshots/
-    └── README.md
+    ├── README.md
+    ├── Executive_Overview.png
+    ├── Store_Performance.png
+    ├── Product_Category_Analysis.png
+    └── Financial_Impact.png
 ```
+
+The data, report and screenshot files are included in the companion upload package. The final PBIX must be copied from your Power BI computer into `PowerBI/` before the repository is complete.
 
 ## How to reproduce
 
